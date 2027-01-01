@@ -83,7 +83,7 @@ const Hero = () => {
                 </div>
                 <div className="text-green-300 ml-4">// Shipping ML APIs, not just notebooks</div>
                 <div className="text-green-300 ml-4">// Turning resumes & signals into working systems</div>
-                <div className="text-green-300 ml-4">// 95% test coverage, 100% sleep deprived</div>
+                <div className="text-green-300 ml-4">// Tested, documented and deployed</div>
                 <div className="text-white">{'}'}</div>
               </div>
               <div className="flex space-x-2 mt-6">

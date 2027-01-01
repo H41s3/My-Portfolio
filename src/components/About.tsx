@@ -1,6 +1,6 @@
 
 import { useState, useEffect } from "react";
-import { Terminal, Smartphone, GraduationCap } from "lucide-react";
+import { Terminal, Bot, GraduationCap } from "lucide-react";
 
 const About = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -35,7 +35,7 @@ const About = () => {
         <div className={`max-w-3xl mx-auto text-center mb-16 ${isVisible ? "animate-fade-in" : "opacity-0"}`}>
           <span className="section-label">// about</span>
           <h2 className="section-title text-center mx-auto after:left-1/2 after:-translate-x-1/2">
-            My Journey as a Developer
+            About Me
           </h2>
           <p className="text-muted-foreground mt-4">
           Software Engineering (Honours) student at Deakin University focused on machine learning, AI, and backend development with Python. I enjoy solving complex problems and building systems that work behind the scenes.
@@ -54,7 +54,7 @@ const About = () => {
               I build with Python to ship robust backend solutions and experiment with ML models, from a production-grade sentiment analysis API to an NLP-powered resume parser. I've also built full-stack web apps to sharpen those skills end to end, but my real interest is what happens behind the scenes — designing APIs, processing data, and building systems that think.
             </p>
             <p className="leading-relaxed">
-              Outside of coding, I keep up with the latest in AI research and tinker with side projects — because even future ML engineers need a break now and then.
+              Outside of coursework, I follow AI research and build hardware projects, most recently an ESP32 desk robot.
             </p>
           </div>
 
@@ -78,11 +78,11 @@ const About = () => {
                 </li>
                 <li className="flex items-start">
                   <div className="p-2 rounded-lg bg-primary/10 mr-4 text-primary shrink-0">
-                    <Smartphone className="h-5 w-5" />
+                    <Bot className="h-5 w-5" />
                   </div>
                   <div>
-                    <p className="font-medium">Learning iOS development</p>
-                    <p className="text-sm text-muted-foreground">Building a SwiftUI app, still in progress</p>
+                    <p className="font-medium">Connecting software to hardware</p>
+                    <p className="text-sm text-muted-foreground">An ESP32 desk robot, with a browser version live on the web</p>
                   </div>
                 </li>
                 <li className="flex items-start">

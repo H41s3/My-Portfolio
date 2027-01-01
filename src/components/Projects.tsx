@@ -41,6 +41,24 @@ const projects = [
     challenges: "Shipping a personal tray app to the Microsoft Store meant treating packaging and release as first-class work. I automated Windows and Mac builds with electron-builder and GitHub Actions so store submissions stayed repeatable instead of being a one-off local process."
   },
   {
+    id: 5,
+    title: "Virtual Rice — Desk Robot",
+    description: "A browser version of my ESP32 desk robot. The page drives an animated face with the same text protocol the hardware uses over USB, so anyone can try it without the device.",
+    image: "/virtual-rice.png",
+    tags: ["JavaScript", "Canvas", "Web Audio", "ESP32", "GitHub Actions"],
+    demoLink: "https://virtual-rice.netlify.app",
+    githubLink: "https://github.com/H41s3/virtual-rice",
+    featured: true,
+    stat: "No framework · no runtime dependencies · tested in CI",
+    keyFeatures: [
+      "Animated 128×64 pixel face ported from the robot's ESP32 display to the browser",
+      "One message protocol shared by the physical robot and the web version",
+      "Rule-based replies that respond to both the topic and the style of a message, with a fallback for any input",
+      "Pre-recorded speech, keyboard and screen-reader support, and a strict content security policy"
+    ],
+    challenges: "The robot needed to be usable by people who don't have the hardware. I separated the face from the page so it takes protocol messages in and returns pixels, which means it can be tested without a browser and the source of the replies can be swapped without changing the display."
+  },
+  {
     id: 3,
     title: "Smart Resume Parser",
     description: "A full-stack NLP application that parses PDF/DOCX resumes into structured data, scores them 0–100, and suggests concrete improvements — built with FastAPI, spaCy, and React.",
@@ -77,7 +95,7 @@ const projects = [
   }
 ];
 
-const INITIAL_VISIBLE_COUNT = 3;
+const INITIAL_VISIBLE_COUNT = 6;
 
 const Projects = () => {
   const [selectedProject, setSelectedProject] = useState(null);
@@ -136,7 +154,7 @@ const Projects = () => {
           {visibleProjects.map((project, index) => (
             <button 
               key={project.id}
-              className={`project-card bg-card w-full text-left ${isVisible || showAllProjects ? "animate-slide-in-bottom" : "opacity-0"}`}
+              className={`project-card bg-card w-full text-left flex flex-col items-stretch justify-start ${isVisible || showAllProjects ? "animate-slide-in-bottom" : "opacity-0"}`}
               style={{ animationDelay: `${0.1 * (index + 1)}s` }}
               onClick={() => setSelectedProject(project)}
               tabIndex={0}
